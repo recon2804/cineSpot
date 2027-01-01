@@ -26,4 +26,13 @@
     margin: 0 auto;
     max-width: 1280px;
     background-color: var(--background);
+    color: var(--primary-text);
+}
+
+h1 {
+    font-size: 40px;
+}
+
+h2 {
+    font-size: 28px;
 }
