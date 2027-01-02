@@ -1,4 +1,4 @@
-const data = [
+export const data = [
     {
         id: 1,
         title: "Interstellar",
@@ -96,3 +96,4 @@ const data = [
     },
 
 ]
+
